@@ -9,6 +9,9 @@ class DefaultFirebaseOptions {
   static const _authDomain = String.fromEnvironment('FIREBASE_AUTH_DOMAIN');
   static const _storageBucket =
       String.fromEnvironment('FIREBASE_STORAGE_BUCKET');
+  static const useEmulators = bool.fromEnvironment('FIREBASE_USE_EMULATORS');
+  static const emulatorHost =
+      String.fromEnvironment('FIREBASE_EMULATOR_HOST', defaultValue: 'localhost');
 
   static bool get isConfigured =>
       _apiKey.isNotEmpty &&
