@@ -1,0 +1,10 @@
+{
+  "FIREBASE_API_KEY": "demo-api-key",
+  "FIREBASE_APP_ID": "1:1234567890:web:loop-emulator",
+  "FIREBASE_MESSAGING_SENDER_ID": "1234567890",
+  "FIREBASE_PROJECT_ID": "demo-loop",
+  "FIREBASE_AUTH_DOMAIN": "demo-loop.firebaseapp.com",
+  "FIREBASE_STORAGE_BUCKET": "demo-loop.appspot.com",
+  "FIREBASE_USE_EMULATORS": "true",
+  "FIREBASE_EMULATOR_HOST": "localhost"
+}

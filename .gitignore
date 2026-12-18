@@ -20,6 +20,7 @@
 /dev/docs/doc/
 /dev/docs/flutter.docs.zip
 /firebase.config.json
+/firebase.emulator.config.json
 /dev/docs/lib/
 /dev/docs/pubspec.yaml
 /dev/integration_tests/**/xcuserdata
